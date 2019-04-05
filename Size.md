@@ -1,0 +1,1 @@
+https://github.com/Terasology/Maze/wiki/Maze-and-Area-Size
